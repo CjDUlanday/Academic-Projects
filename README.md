@@ -1,27 +1,17 @@
 
-# Raspberry Pi Projects
+# Academic Projects
 
-A collection of my Raspberry Pi projects and academic exercises as a Computer Engineering student.
+Welcome to my collection of academic projects and work as a Computer Engineering student at Laguna State Polytechnic University.
 
-## Projects and Exercises
+It will serve as the place to keep some of the things I've built, experimented with, and learned to create
 
-This repository contains practical exercises involving:
+## What's Inside
 
-- GPIO programming
-- OLED displays
-- Ultrasonic sensors
-- LED control
-- Servo motors
-- Hardware integration
+- Microcontroller-based projects.
+- Software Developments
+- On going undergraduate thesis
 
-## Hardware and Tools
+---
 
-- Raspberry Pi 4
-- Python
-- Raspberry Pi OS
-- Thonny IDE
-
-## Author
-
-Christian Jay D. Ulanday
-  
+**Christian Jay D. Ulanday**  
+Computer Engineering Student | Laguna State Polytechnic University
