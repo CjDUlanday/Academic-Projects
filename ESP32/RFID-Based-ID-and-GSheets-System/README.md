@@ -8,6 +8,16 @@ This project uses an ESP32 and an RFID reader to identify registered users throu
 
 If the card is recognized, access is granted and the attendance information is sent to Google Sheets through a Google Apps Script web app. An OLED display, LEDs, and a buzzer provide feedback during the scanning process.
 
+## Self-Contributions
+Developed the code for 
+- RFID card scanning
+- User verification
+- OLED display updates
+- LED and buzzer indicators
+- Wi-Fi connectivity
+- Attendance logging through Google Sheets
+- Assisted with hardware wiring and component connections
+
 ## Features
 
 - RFID card scanning and UID identification
@@ -41,18 +51,6 @@ If the card is recognized, access is granted and the attendance information is s
 - Adafruit SH110X Library
 - SPI
 - Wire
-
-## Pin Configuration
-
-| Component | ESP32 GPIO |
-|---|---|
-| RFID RST | GPIO 4 |
-| RFID SS/SDA | GPIO 5 |
-| Buzzer | GPIO 27 |
-| Red LED | GPIO 32 |
-| Green LED | GPIO 33 |
-| OLED SDA | GPIO 21 |
-| OLED SCL | GPIO 22 |
 
 ## How It Works
 
